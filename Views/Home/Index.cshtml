@@ -1,0 +1,114 @@
+﻿@{
+    ViewData["Title"] = "Dashboard";
+}
+
+<div class="container mt-5">
+    <h1 class="text-center mb-4">Welcome to College Information Portal</h1>
+
+    <div class="row">
+        <!-- Notes Card -->
+        <div class="col-md-3 mb-4">
+            <div class="card h-100 text-center shadow-sm" onclick="location.href='@Url.Action("Note", "Home")'" style="cursor:pointer;">
+                <div class="card-body">
+                    <img src="~/Image/note.png" alt="Notes" style="width: 150px; height: 150px;" />
+                     <h5 class="card-title">Notes</h5>
+                   
+                </div>
+            </div>
+        </div>
+
+        <!-- Campus Map Card -->
+        <div class="col-md-3 mb-4">
+            <div class="card h-100 text-center shadow-sm" onclick="location.href='@Url.Action("Map", "Home")'" style="cursor:pointer;">
+                <div class="card-body">
+                    <img src="~/Image/note.png" alt="Notes" style="width: 150px; height: 150px;" />
+                    <h5 class="card-title">Campus Map</h5>
+                    
+                </div>
+            </div>
+        </div>
+
+        <!-- Staff Info Card -->
+        <div class="col-md-3 mb-4">
+            <div class="card h-100 text-center shadow-sm" onclick="location.href='@Url.Action("Staff", "Home")'" style="cursor:pointer;">
+                <div class="card-body">
+                    <img src="~/Image/staff.png"  style="width: 150px; height: 150px;" />
+                    <h5 class="card-title">Staff Info</h5>
+                    
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3 mb-4">
+            <div class="card h-100 text-center shadow-sm" onclick="location.href='@Url.Action("CProgram", "Home")'" style="cursor:pointer;">
+                <div class="card-body">
+                    <img src="~/Image/note.png" alt="Notes" style="width: 150px; height: 150px;" />
+                    <h5 class="card-title">Program Info</h5>
+                    
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3 mb-4">
+            <div class="card h-100 text-center shadow-sm" onclick="location.href='@Url.Action("Calendar", "Home")'" style="cursor:pointer;">
+                <div class="card-body">
+                    <img src="~/Image/calendar.png" style="width: 150px; height:150px;" />
+                    <h5 class="card-title">Calendar</h5>
+                    
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3 mb-4">
+            <div class="card h-100 text-center shadow-sm" onclick="location.href='@Url.Action("Library", "Home")'" style="cursor:pointer;">
+                <div class="card-body">
+                    <img src="~/Image/note.png" alt="Notes" style="width: 150px; height: 150px;" />
+                    <h5 class="card-title">Library</h5>
+                    
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3 mb-4">
+            <div class="card h-100 text-center shadow-sm"
+            onclick="location.href='@Url.Action("Schedule", "Home")'" 
+            style="cursor:pointer;">
+                <div class="card-body">
+                    <img src="~/Image/note.png" alt="Notes" style="width: 150px; height: 150px;" />
+                    <h5 class="card-title">Schedule</h5>
+                    
+                </div>
+            </div>
+        </div>
+        
+
+        
+        <div class="col-md-3 mb-4">
+            <div class="card h-100 text-center shadow-sm"
+                 onclick="location.href='@Url.Action("Formats", "Home")'"
+                 style="cursor:pointer;">
+                <div class="card-body">
+                    <img src="~/Image/note.png" alt="Notes" style="width: 150px; height: 150px;" />
+                    <h5 class="card-title">Formats</h5>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    body {
+        background-color: #f8f9fa;
+    }
+
+    .card:hover {
+        transform: translateY(-5px);
+        transition: 0.3s;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    }
+
+    .card h5 {
+        color: #004080;
+    }
+</style>
